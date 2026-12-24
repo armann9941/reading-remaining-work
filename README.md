@@ -15,9 +15,12 @@ No progress bars covering webpages. No unnecessary distractions. Just your remai
 - **Simple Experience** – Install it and start reading.
 
 ## Screenshots
+### Reading Progress
+![Reading Progress](screenshots/screenshot_1.png)
 
-<img width="1280" height="800" alt="Gemini_Generated_Image_ba13c2bdbd110aba (1)" src="https://github.com/user-attachments/assets/c6e7357b-0700-4677-a20d-3bd20cae9ff9" />
-<img width="1280" height="800" alt="Gemini_Generated_Image_a258b8fb2591ec85 (1)" src="https://github.com/user-attachments/assets/f21a73d7-cc29-44fe-b5cc-f8e6df8e1c0b" />
+### Browser Toolbar
+![Browser Toolbar](screenshots/toolbar_2.png)
+
 
 
 ## Installation (Brave Browser)
