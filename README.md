@@ -16,10 +16,15 @@ No progress bars covering webpages. No unnecessary distractions. Just your remai
 
 ## Screenshots
 ### Reading Progress
-![Reading Progress](screenshots/screenshot_1.png)
+### Reading Progress
+Shows the remaining reading percentage directly in the browser toolbar.
 
-### Browser Toolbar
-![Browser Toolbar](screenshots/toolbar_2.png)
+![Reading Progress](Screenshots/reading-progress.png)
+
+### Color Customization
+Customize the color of the extension icon.
+
+![Color Customization](Screenshots/color-change.png)
 
 
 
